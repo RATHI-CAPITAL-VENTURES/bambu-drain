@@ -4,6 +4,14 @@
 header equals `VERSION`, is new relative to the base branch, and increases
 monotonically. A MINOR bump is a milestone and must ship a retro.
 
+## 0.10.2 — 2026-12-02
+
+### Docs
+
+- **CLAUDE.md gains the shared `ria-face` agent rule**: wherever RIA appears in
+  a UI, mock or artifact, draw her face (FacePanel), never an orb. Synced from
+  RIA's `templates/agent-rules/`; this repo's ruleset needs a PR for it.
+
 ## 0.10.1 — 2026-10-04
 
 ### Docs

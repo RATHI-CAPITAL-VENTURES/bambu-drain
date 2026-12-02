@@ -24,3 +24,19 @@ project.
 - Unattended runs (a schedule, a self-ship) cannot get a lock, so they must not
   ship a large UI change: publish the mock and stop.
 <!-- /ria:ui-artifact-first -->
+
+<!-- ria:ria-face v1 — source: RIA/templates/agent-rules/ria-face.md; edit there, not here -->
+## RIA is drawn as her face, never an orb
+
+**Wherever RIA appears in a UI, mock or artifact, draw her face**, the creature
+in the RIA repo at `app/RIAKit/Sources/RIAKit/FacePanel.swift`:
+
+- a soft body in her hue, with a radial highlight;
+- two rounded ears on top;
+- two dark dot eyes, each with a small light spark;
+- a small resting smile;
+- a contact shadow under her.
+
+Never draw an orb, a glowing sphere or a particle ball for her, not even as a
+small avatar, status dot or button. This was set by the owner on 2026-12-02.
+<!-- /ria:ria-face -->
