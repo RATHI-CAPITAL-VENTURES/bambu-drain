@@ -25,11 +25,11 @@ project.
   ship a large UI change: publish the mock and stop.
 <!-- /ria:ui-artifact-first -->
 
-<!-- ria:ria-face v1 — source: RIA/templates/agent-rules/ria-face.md; edit there, not here -->
+<!-- ria:ria-face v2 — source: RIA/templates/agent-rules/ria-face.md; edit there, not here -->
 ## RIA is drawn as her face, never an orb
 
 **Wherever RIA appears in a UI, mock or artifact, draw her face**, the creature
-in the RIA repo at `app/RIAKit/Sources/RIAKit/FacePanel.swift`:
+in the RIA repo (FacePanel.swift, under app/RIAKit/Sources/RIAKit):
 
 - a soft body in her hue, with a radial highlight;
 - two rounded ears on top;
