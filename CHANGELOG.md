@@ -4,6 +4,13 @@
 header equals `VERSION`, is new relative to the base branch, and increases
 monotonically. A MINOR bump is a milestone and must ship a retro.
 
+## 0.10.3 — 2026-12-02
+
+### Docs
+
+- **The `ria-face` agent rule is v2**: it names FacePanel.swift in plain text,
+  since a backticked path to another repo fails `doc-refs` guards elsewhere.
+
 ## 0.10.2 — 2026-12-02
 
 ### Docs
